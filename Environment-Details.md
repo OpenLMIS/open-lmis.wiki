@@ -4,7 +4,7 @@
 **Username** : root
 **Password**: !abcd4321
 **OS** : CentOS 64 bit
-**Disk Size **: 50 GB
+**Disk Size**: 50 GB
 **Ram** : 4 GB
 **CPU** : 1 
 
@@ -13,7 +13,7 @@
 **Username** : root
 **Password**: !abcd4321
 **OS** : CentOS 64 bit
-**Disk Size **: 50 GB
+**Disk Size**: 50 GB
 **Ram** : 4 GB
 **CPU** : 1 
 
@@ -22,7 +22,7 @@
 **Username** : root
 **Password**: !abcd4321
 **OS** : CentOS 64 bit
-**Disk Size **: 50 GB
+**Disk Size**: 50 GB
 **Ram** : 4 GB
 **CPU** : 1 
 
