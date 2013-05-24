@@ -1,4 +1,4 @@
-## OpenLmis VM detials
+## OpenLmis VM details
 ### 1. CI 
 **IP Address**: 192.168.34.1   
 **Username** : root
