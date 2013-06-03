@@ -1,4 +1,9 @@
 Links to commits for database changes -
+
+-- Making audit fields consistent across all tables --
 * https://github.com/OpenLMIS/open-lmis/commit/5c6dd92edacab26eafbe20c8558a6e26fc6b78ca 
 * https://github.com/OpenLMIS/open-lmis/commit/a562ad6d662dff0e9df634979d5dfdc247c9d7cc
 * https://github.com/OpenLMIS/open-lmis/commit/c713b6dad2ebc898f4114c4908aedaea66f52bb9
+
+-- Adding column 'push' to programs table to indicate whether it is push based or pull based.
+* https://github.com/OpenLMIS/open-lmis/commit/2c90bb66c760e05c99f9a12cf0bfde6cb1dc30c7
