@@ -5,5 +5,5 @@ Links to commits for database changes -
 * https://github.com/OpenLMIS/open-lmis/commit/a562ad6d662dff0e9df634979d5dfdc247c9d7cc
 * https://github.com/OpenLMIS/open-lmis/commit/c713b6dad2ebc898f4114c4908aedaea66f52bb9
 
--- Adding column 'push' to programs table to indicate whether it is push based or pull based.
+-- Adding column 'push' to programs table to indicate whether it is push based or pull based --
 * https://github.com/OpenLMIS/open-lmis/commit/2c90bb66c760e05c99f9a12cf0bfde6cb1dc30c7
