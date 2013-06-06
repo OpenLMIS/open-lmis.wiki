@@ -7,3 +7,6 @@ Links to commits for database changes -
 
 -- Adding column 'push' to programs table to indicate whether it is push based or pull based --
 * https://github.com/OpenLMIS/open-lmis/commit/2c90bb66c760e05c99f9a12cf0bfde6cb1dc30c7
+
+-- Adding columns 'catchment Population', 'longitude', 'latitude' to geographic_Zones --
+* https://github.com/OpenLMIS/open-lmis/commit/4c8b3b9683d80c881ccfd1357f9ef308f53661b4
