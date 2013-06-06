@@ -10,3 +10,6 @@ Links to commits for database changes -
 
 -- Adding columns 'catchment Population', 'longitude', 'latitude' to geographic_Zones --
 * https://github.com/OpenLMIS/open-lmis/commit/4c8b3b9683d80c881ccfd1357f9ef308f53661b4
+
+-- Adding columns 'productGroupId' to products table --
+* https://github.com/OpenLMIS/open-lmis/commit/e1df78018eee69160d424c1ce488448e49d49fb0
