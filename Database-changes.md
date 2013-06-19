@@ -23,3 +23,7 @@ Links to commits for database changes -
 **Adding table for facility allocation program products**
 * https://github.com/OpenLMIS/open-lmis/commit/4997a5ec88faff4b7df8d07c62827c9addb8e315
 * https://github.com/OpenLMIS/open-lmis/commit/bddb59af6a08ac22b6e32849ce766f3780566af2
+
+**Added unique constraint to facility allocation program products on facilityId and programProductId
+and added not null constraint to programProductId on program_product_isa table**
+* https://github.com/OpenLMIS/open-lmis/commit/6d0d01f841fef33126aa7993eb105be7af825c62
