@@ -17,9 +17,9 @@ Links to commits for database changes -
 **Adding delivery zone ID field to role_assignments**
 * https://github.com/OpenLMIS/open-lmis/commit/f60cfc6676a3931dcc0e7211d631eff820ff28e3
 
-**Removing isa from program product table and adding programProductId to program product isa.
+**Removing isa from program product table and adding programProductId to program product isa**
 * https://github.com/OpenLMIS/open-lmis/commit/8c367a7528331f75622988137ae47df18175cbee
 
-**Adding table for facility allocation program products
+**Adding table for facility allocation program products**
 * https://github.com/OpenLMIS/open-lmis/commit/4997a5ec88faff4b7df8d07c62827c9addb8e315
 * https://github.com/OpenLMIS/open-lmis/commit/bddb59af6a08ac22b6e32849ce766f3780566af2
