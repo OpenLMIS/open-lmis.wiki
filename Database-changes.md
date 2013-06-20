@@ -1,4 +1,6 @@
 Links to commits for database changes -
+**Adding tables for Regimen and Regimen Categories, Adding regimenTemplateConfigured to Programs**
+* https://github.com/OpenLMIS/open-lmis/commit/3210f46d8f12643e19bbf2a0e78811991846a230
 
 **Making audit fields consistent across all tables**
 * https://github.com/OpenLMIS/open-lmis/commit/5c6dd92edacab26eafbe20c8558a6e26fc6b78ca 
