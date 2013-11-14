@@ -25,9 +25,9 @@
 #### Global variables used in R&R computation:
 <table>
 <tr><td>S No</td><td>Field</td><td>Variable Indicator</td><td>Notes</td></tr>
-1	CurrentlyApplicableMaxMonths	MaxMonthsStock	found in FacilityApprovedProductList table
-2	No of Months In Reporting Period	M	will be in the ProcessingPeriods table
-3	Doses per month	No of doses per month	in ProgramProducts table
-4	Doses per Dispensing Unit	G	in Products table
-5	PackSize	PackSize	in Products table
-6	Price	Price	in ProgramProducts table
+<tr><td>1</td><td>CurrentlyApplicableMaxMonths</td><td>MaxMonthsStock</td><td>found in FacilityApprovedProductList table</td></tr>
+<tr><td>2</td><td>No of Months In Reporting Period</td><td>M</td><td>will be in the ProcessingPeriods table</td></tr>
+<tr><td>3</td><td>Doses per month</td><td>No of doses per month</td><td>in ProgramProducts table</td></tr>
+<tr><td>4</td><td>Doses per Dispensing Unit</td><td>G</td><td>in Products table</td></tr>
+<tr><td>5</td><td>PackSize</td><td>PackSize</td><td>in Products table</td></tr>
+<tr><td>6</td><td>Price</td><td>Price</td><td>in ProgramProducts table</td></tr>
